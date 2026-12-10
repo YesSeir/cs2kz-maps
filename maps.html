@@ -1,0 +1,810 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CS2KZ — редактор maps.json</title>
+<style>
+  :root{
+    --bg:#0f1115; --panel:#171a21; --panel2:#1e222b; --border:#2a2f3a;
+    --text:#e6e9ef; --muted:#8b93a1; --accent:#4f8cff; --accent-h:#3b6fd4;
+    --danger:#ff5c5c; --ok:#3ddc84;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--text); font-size:14px;
+    font-family:system-ui,-apple-system,"Segoe UI",Roboto,Ubuntu,sans-serif;
+  }
+  header{
+    padding:16px 20px; border-bottom:1px solid var(--border);
+    display:flex; align-items:center; gap:14px; flex-wrap:wrap;
+    background:linear-gradient(180deg,#191d26,#12151b);
+  }
+  header h1{font-size:16px; margin:0; letter-spacing:.3px}
+  header .badge{
+    font-size:12px; color:var(--muted); background:var(--panel2);
+    border:1px solid var(--border); padding:3px 8px; border-radius:999px;
+  }
+  header .spacer{flex:1}
+  .layout{
+    display:grid; grid-template-columns:360px 1fr; gap:16px;
+    padding:16px; max-width:1500px; margin:0 auto; align-items:start;
+  }
+  @media (max-width:920px){ .layout{grid-template-columns:1fr} }
+
+  .panel{
+    background:var(--panel); border:1px solid var(--border);
+    border-radius:12px; padding:16px;
+  }
+  .panel h2{
+    font-size:13px; text-transform:uppercase; letter-spacing:.8px;
+    color:var(--muted); margin:0 0 14px; font-weight:600;
+  }
+  .field{margin-bottom:12px}
+  .field label{display:block; font-size:12px; color:var(--muted); margin-bottom:5px}
+  .field input{
+    width:100%; padding:9px 11px; border-radius:8px; color:var(--text);
+    background:var(--panel2); border:1px solid var(--border);
+    font-size:14px; font-family:inherit; outline:none; transition:border-color .15s;
+  }
+  .field input:focus{border-color:var(--accent)}
+  .field input:invalid{border-color:var(--danger)}
+  .row2{display:grid; grid-template-columns:1fr 1fr; gap:10px}
+  .row4{display:grid; grid-template-columns:1fr 1fr; gap:10px}
+
+  .img-preview{
+    margin-top:2px; background:var(--panel2); border:1px dashed var(--border);
+    border-radius:8px; padding:10px; font-size:11.5px;
+    color:var(--muted); word-break:break-all; line-height:1.55;
+  }
+  .img-preview .row{display:flex; gap:10px; align-items:center}
+  .img-preview .row + .row{margin-top:8px; padding-top:8px; border-top:1px solid var(--border)}
+  .img-preview .thumb-mini{
+    width:80px; height:45px; object-fit:cover; border-radius:6px; flex:0 0 auto;
+    background:linear-gradient(135deg,#232833,#1a1e26); border:1px solid var(--border);
+  }
+  .img-preview b{color:var(--accent); font-weight:600}
+  .img-preview .lbl{display:block; font-size:10.5px; color:var(--muted); text-transform:uppercase; letter-spacing:.5px; margin-bottom:2px}
+
+  .btn{
+    display:inline-flex; align-items:center; gap:6px; justify-content:center;
+    padding:9px 14px; border-radius:8px; cursor:pointer; font-size:13px;
+    font-family:inherit; font-weight:600; border:1px solid var(--border);
+    background:var(--panel2); color:var(--text); transition:.15s;
+  }
+  .btn:hover{background:#262b36}
+  .btn.primary{background:var(--accent); border-color:var(--accent); color:#fff}
+  .btn.primary:hover{background:var(--accent-h); border-color:var(--accent-h)}
+  .btn.danger{color:var(--danger); border-color:#43303a}
+  .btn.danger:hover{background:#2a1f25}
+  .btn.active{background:var(--accent); border-color:var(--accent); color:#fff}
+  .btn.active:hover{background:var(--accent-h)}
+  .btn:disabled{opacity:.45; cursor:not-allowed}
+
+  .form-actions{display:flex; gap:8px; margin-top:14px}
+  .form-actions .btn{flex:1}
+
+  .toolbar{display:flex; gap:8px; flex-wrap:wrap; margin-bottom:12px; align-items:center}
+  .toolbar .spacer{flex:1}
+
+  .badge-pill{
+    display:inline-block; padding:1px 7px; border-radius:999px;
+    background:var(--panel); color:var(--muted); font-size:11px; font-weight:600;
+    min-width:20px; text-align:center; border:1px solid var(--border);
+  }
+  .btn.active .badge-pill{background:#fff3; color:#fff; border-color:#fff4}
+
+  .table-wrap{overflow-x:auto; border-radius:10px; border:1px solid var(--border)}
+  table{width:100%; border-collapse:collapse; font-size:13px; min-width:880px}
+  thead th{
+    text-align:left; padding:10px 12px; background:var(--panel2);
+    color:var(--muted); font-size:11px; letter-spacing:.6px;
+    text-transform:uppercase; font-weight:600; white-space:nowrap;
+    border-bottom:1px solid var(--border);
+  }
+  tbody td{padding:8px 12px; border-bottom:1px solid var(--border); vertical-align:middle}
+  tbody tr:last-child td{border-bottom:none}
+  tbody tr:hover{background:#1b1f28}
+  td.num{font-variant-numeric:tabular-nums; color:var(--muted); white-space:nowrap}
+  td.mapname{font-weight:600; white-space:nowrap}
+  .thumb{
+    width:84px; height:47px; object-fit:cover; border-radius:6px;
+    background:linear-gradient(135deg,#232833,#1a1e26);
+    display:block; border:1px solid var(--border);
+  }
+  .thumb.placeholder{
+    display:flex; align-items:center; justify-content:center;
+    color:var(--muted); font-size:10px; text-transform:uppercase; letter-spacing:.5px;
+  }
+  .actions{display:flex; gap:6px; justify-content:flex-end}
+  .icon{
+    width:30px; height:30px; display:grid; place-items:center; cursor:pointer;
+    border-radius:7px; background:var(--panel2); color:var(--text);
+    border:1px solid var(--border); font-size:14px; line-height:1; transition:.15s;
+  }
+  .icon:hover{background:#2b3140}
+  .icon.danger:hover{background:#3a2229; color:var(--danger); border-color:#4a2c34}
+  .empty{text-align:center; color:var(--muted); padding:34px 10px !important}
+  .tiers{font-variant-numeric:tabular-nums; white-space:nowrap}
+  .tag{
+    display:inline-block; padding:1px 7px; border-radius:999px; font-size:11px;
+    background:var(--panel2); border:1px solid var(--border); color:var(--muted);
+  }
+
+  /* статус картинки */
+  tr[data-status="fallback"] .thumb{border-color:#4a3f1d}
+  tr[data-status="none"] .thumb{opacity:.4; filter:grayscale(1)}
+
+  /* индикатор «новой» карты */
+  tr.is-new { box-shadow: inset 3px 0 0 var(--ok); }
+  tr.is-new td:first-child { padding-left: 15px; }
+
+  .toast{
+    position:fixed; left:50%; bottom:24px; transform:translate(-50%,20px);
+    background:#20252f; border:1px solid var(--border); color:var(--text);
+    padding:10px 16px; border-radius:10px; font-size:13px; opacity:0;
+    pointer-events:none; transition:.25s; z-index:150; box-shadow:0 10px 30px #0008;
+    max-width:90vw;
+  }
+  .toast.show{opacity:1; transform:translate(-50%,0)}
+  .toast.ok{border-color:#2c4a37; color:var(--ok)}
+  .toast.err{border-color:#4a2c34; color:var(--danger)}
+  .hint{font-size:11.5px; color:var(--muted); margin-top:6px; line-height:1.45}
+  .hint code{background:var(--panel2); padding:1px 5px; border-radius:4px; font-size:11px}
+
+  /* модалка */
+  .modal-backdrop{
+    position:fixed; inset:0; background:#000a; z-index:120;
+    display:none; align-items:center; justify-content:center; padding:20px;
+  }
+  .modal-backdrop.show{display:flex}
+  .modal-box{
+    background:var(--panel); border:1px solid var(--border);
+    border-radius:12px; padding:20px; max-width:640px; width:100%;
+    box-shadow:0 20px 60px #000c;
+  }
+  .modal-box h3{margin:0 0 12px; font-size:15px}
+  .modal-box textarea{
+    width:100%; min-height:240px; padding:12px;
+    background:var(--panel2); border:1px solid var(--border);
+    border-radius:8px; color:var(--text);
+    font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    font-size:13px; resize:vertical; outline:none; line-height:1.55;
+  }
+  .modal-box textarea:focus{border-color:var(--accent)}
+  .modal-actions{display:flex; gap:8px; margin-top:14px; flex-wrap:wrap}
+  .modal-actions .btn{flex:1; min-width:130px}
+</style>
+</head>
+<body>
+
+<header>
+  <h1>CS2KZ · редактор maps.json</h1>
+  <span class="badge" id="counter">0 записей</span>
+  <span class="spacer"></span>
+  <button class="btn" id="btnImport">Импорт</button>
+  <button class="btn" id="btnCopy">Скопировать JSON</button>
+  <button class="btn primary" id="btnDownload">Скачать maps.json</button>
+  <input type="file" id="fileInput" accept=".json,application/json" hidden>
+</header>
+
+<div class="layout">
+
+  <section class="panel">
+    <h2 id="formTitle">Добавить карту</h2>
+    <form id="mapForm" autocomplete="off">
+
+      <div class="field">
+        <label for="mapname">mapname *</label>
+        <input id="mapname" name="mapname" placeholder="bkz_goldbhop" required
+               pattern="[A-Za-z0-9_\-]+">
+      </div>
+
+      <div class="field">
+        <label for="coursename">coursename</label>
+        <input id="coursename" name="coursename" placeholder="Main" value="Main">
+      </div>
+
+      <div class="row2">
+        <div class="field">
+          <label for="courseid">courseid *</label>
+          <input id="courseid" name="courseid" type="number" min="1" step="1" value="1" required>
+        </div>
+        <div class="field">
+          <label for="workshopid">workshopid *</label>
+          <input id="workshopid" name="workshopid" inputmode="numeric"
+                 placeholder="3214939683" pattern="[0-9]+" required>
+        </div>
+      </div>
+
+      <div class="field">
+        <label>Картинка</label>
+        <div class="img-preview" id="imgPreview">—</div>
+      </div>
+
+      <div class="row4">
+        <div class="field">
+          <label for="ckznubtier">ckznubtier</label>
+          <input id="ckznubtier" name="ckznubtier" type="number" min="1" max="10" step="1" value="1">
+        </div>
+        <div class="field">
+          <label for="ckzprotier">ckzprotier</label>
+          <input id="ckzprotier" name="ckzprotier" type="number" min="1" max="10" step="1" value="1">
+        </div>
+        <div class="field">
+          <label for="vnlnubtier">vnlnubtier</label>
+          <input id="vnlnubtier" name="vnlnubtier" type="number" min="1" max="10" step="1" value="1">
+        </div>
+        <div class="field">
+          <label for="vnlprotier">vnlprotier</label>
+          <input id="vnlprotier" name="vnlprotier" type="number" min="1" max="10" step="1" value="1">
+        </div>
+      </div>
+
+      <div class="form-actions">
+        <button type="submit" class="btn primary" id="btnSubmit">Добавить</button>
+        <button type="button" class="btn" id="btnCancel" disabled>Отмена</button>
+      </div>
+      <div class="hint">Ключ в списке = <b>mapname</b> + <b>courseid</b>.</div>
+    </form>
+  </section>
+
+  <section class="panel">
+    <h2>Список карт</h2>
+    <div class="toolbar">
+      <input class="btn" id="search" placeholder="Поиск по названию…"
+             style="cursor:text;flex:0 0 200px;text-align:left">
+      <button class="btn" id="btnFilterNoImg" title="Показать карты без локальной картинки">
+        Без картинки <span class="badge-pill" id="noImgCount">0</span>
+      </button>
+      <button class="btn" id="btnDiscord" title="Сгенерировать список новых карт для Discord">
+        Для Discord <span class="badge-pill" id="newCount">0</span>
+      </button>
+      <span class="spacer"></span>
+      <button class="btn danger" id="btnClear">Очистить всё</button>
+    </div>
+
+    <div class="table-wrap">
+      <table id="mapsTable">
+        <thead>
+          <tr>
+            <th>Превью</th>
+            <th>mapname</th>
+            <th>coursename</th>
+            <th>courseid</th>
+            <th>workshopid</th>
+            <th>CKZ nub/pro</th>
+            <th>VNL nub/pro</th>
+            <th style="text-align:right">Действия</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </div>
+    <div class="hint">
+      Превью берётся из локальной папки <code>maps/</code> рядом с этим HTML.
+      Если файла нет — подставляется картинка из поля <code>image</code> (GitHub).
+    </div>
+  </section>
+
+</div>
+
+<div class="modal-backdrop" id="discordModal">
+  <div class="modal-box">
+    <h3>Список для Discord</h3>
+    <textarea id="discordOutput" readonly></textarea>
+    <div class="modal-actions">
+      <button class="btn primary" id="btnCopyDiscord">Скопировать</button>
+      <button class="btn" id="btnClearNew">Сбросить флаг «новые»</button>
+      <button class="btn" id="btnCloseModal">Закрыть</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+(() => {
+  'use strict';
+
+  const IMG_BASE    = 'https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/';
+  const LOCAL_DIR   = 'maps/';
+  const STORAGE_KEY = 'cs2kz-maps-json';
+  const NEW_KEY     = 'cs2kz-maps-newkeys';
+
+  let maps = [];
+  let editIndex = -1;
+  let searchQuery = '';
+  let filterNoImg = false;
+  let newKeys = new Set();
+  const statusCache = new Map(); // mapKey -> {local:bool, remote:bool}
+
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s ?? '').replace(/[&<>"']/g,
+    c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const mapKey = m => `${m.mapname}__${m.courseid}`;
+
+  /* ---------- Картинки ---------- */
+  function buildImage(mapname, courseid) {
+    const cid = Number(courseid);
+    const suffix = (Number.isFinite(cid) && cid > 1) ? '_' + cid : '';
+    return `${IMG_BASE}${mapname}${suffix}.jpg`;
+  }
+
+  function localImage(mapname, courseid) {
+    const cid = Number(courseid);
+    const suffix = (Number.isFinite(cid) && cid > 1) ? '_' + cid : '';
+    return `${LOCAL_DIR}${mapname}${suffix}.jpg`;
+  }
+
+  const imgProbeCache = new Map(); // url -> Promise<boolean>
+  function probeImage(url) {
+    if (!imgProbeCache.has(url)) {
+      imgProbeCache.set(url, new Promise(resolve => {
+        const img = new Image();
+        img.onload  = () => resolve(true);
+        img.onerror = () => resolve(false);
+        img.src = url;
+      }));
+    }
+    return imgProbeCache.get(url);
+  }
+
+  function ensureStatus(m) {
+    const key = mapKey(m);
+    if (statusCache.has(key)) return Promise.resolve(statusCache.get(key));
+    const local  = localImage(m.mapname, m.courseid);
+    const remote = m.image || buildImage(m.mapname, m.courseid);
+    return Promise.all([probeImage(local), probeImage(remote)])
+      .then(([localOk, remoteOk]) => {
+        const st = { local: localOk, remote: remoteOk };
+        statusCache.set(key, st);
+        return st;
+      });
+  }
+
+  /* ---------- Toast ---------- */
+  function toast(msg, type = '') {
+    const t = $('toast');
+    t.textContent = msg;
+    t.className = 'toast show ' + type;
+    clearTimeout(t._timer);
+    t._timer = setTimeout(() => { t.className = 'toast ' + type; }, 2400);
+  }
+
+  /* ---------- Storage ---------- */
+  function save() {
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(maps, null, 2)); } catch (e) {}
+  }
+  function loadNew() {
+    try {
+      const arr = JSON.parse(localStorage.getItem(NEW_KEY) || '[]');
+      newKeys = new Set(Array.isArray(arr) ? arr : []);
+    } catch (e) { newKeys = new Set(); }
+  }
+  function persistNew() {
+    try { localStorage.setItem(NEW_KEY, JSON.stringify([...newKeys])); } catch (e) {}
+  }
+
+  function normalize(m) {
+    const name = String(m.mapname || '').trim();
+    const cid  = Number(m.courseid) || 1;
+    return {
+      mapname:     name,
+      coursename:  String(m.coursename || 'Main').trim() || 'Main',
+      courseid:    cid,
+      workshopid:  String(m.workshopid ?? '').trim(),
+      ckznubtier:  Number(m.ckznubtier) || 1,
+      ckzprotier:  Number(m.ckzprotier) || 1,
+      vnlnubtier:  Number(m.vnlnubtier) || 1,
+      vnlprotier:  Number(m.vnlprotier) || 1,
+      image:       buildImage(name, cid)
+    };
+  }
+
+  /* ---------- Init ---------- */
+  async function init() {
+    loadNew();
+    const raw = localStorage.getItem(STORAGE_KEY);
+    if (raw) {
+      try { maps = JSON.parse(raw).map(normalize); } catch (e) {}
+    }
+    if (!maps.length) {
+      try {
+        const res = await fetch('maps.json', { cache: 'no-store' });
+        if (res.ok) {
+          maps = (await res.json()).map(normalize);
+          save();
+        }
+      } catch (e) {
+        setTimeout(() => toast(
+          'maps.json не загружен. Запусти через локальный сервер (см. подсказку внизу)',
+          'err'
+        ), 300);
+      }
+    }
+    await Promise.all(maps.map(ensureStatus));
+    render();
+    updateCounters();
+  }
+
+  /* ---------- Превью в форме ---------- */
+  function updatePreview() {
+    const name = $('mapname').value.trim();
+    const cid  = Number($('courseid').value) || 1;
+    const box  = $('imgPreview');
+    if (!name) { box.textContent = '—'; return; }
+
+    const local  = localImage(name, cid);
+    const remote = buildImage(name, cid);
+
+    box.innerHTML = `
+      <div class="row">
+        <img class="thumb-mini" src="${esc(local)}" alt="" onerror="this.style.opacity=.25">
+        <div>
+          <span class="lbl">Локально (для сайта)</span>
+          <b>${esc(local)}</b>
+        </div>
+      </div>
+      <div class="row">
+        <div>
+          <span class="lbl">image в JSON</span>
+          ${esc(remote)}
+        </div>
+      </div>
+    `;
+  }
+
+  /* ---------- Рендер ---------- */
+  function render() {
+    const tbody = document.querySelector('#mapsTable tbody');
+    const q = searchQuery.toLowerCase();
+
+    const visible = maps
+      .map((m, i) => ({ m, i }))
+      .filter(({ m }) => {
+        if (q && !String(m.mapname).toLowerCase().includes(q)) return false;
+        if (filterNoImg) {
+          const st = statusCache.get(mapKey(m));
+          if (st && st.local === true) return false;
+        }
+        return true;
+      });
+
+    if (!visible.length) {
+      const msg = maps.length
+        ? (filterNoImg ? 'Все карты с картинками 🎉' : 'Ничего не найдено')
+        : 'Пока пусто — добавь первую карту';
+      tbody.innerHTML = `<tr><td colspan="8" class="empty">${msg}</td></tr>`;
+      return;
+    }
+
+    tbody.innerHTML = visible.map(({ m, i }) => {
+      const key = mapKey(m);
+      const local  = localImage(m.mapname, m.courseid);
+      const remote = m.image || buildImage(m.mapname, m.courseid);
+      const st = statusCache.get(key);
+      const status = st ? (st.local ? 'ok' : (st.remote ? 'fallback' : 'none')) : '';
+      const isNew = newKeys.has(key);
+
+      return `
+      <tr data-i="${i}" data-key="${esc(key)}"
+          data-status="${status}" class="${isNew ? 'is-new' : ''}">
+        <td>
+          <img class="thumb" loading="lazy"
+               src="${esc(local)}"
+               data-fallback="${esc(remote)}"
+               onerror="if(this.dataset.fallback){this.src=this.dataset.fallback;this.dataset.fallback='';}else{this.style.display='none';this.parentNode.innerHTML+='<div class=&quot;thumb placeholder&quot;>no img</div>';}">
+        </td>
+        <td class="mapname">${esc(m.mapname)}</td>
+        <td><span class="tag">${esc(m.coursename)}</span></td>
+        <td class="num">${esc(m.courseid)}</td>
+        <td class="num">${esc(m.workshopid)}</td>
+        <td class="tiers">${esc(m.ckznubtier)} / ${esc(m.ckzprotier)}</td>
+        <td class="tiers">${esc(m.vnlnubtier)} / ${esc(m.vnlprotier)}</td>
+        <td>
+          <div class="actions">
+            <button class="icon" data-act="edit" data-i="${i}" title="Редактировать">✎</button>
+            <button class="icon danger" data-act="del" data-i="${i}" title="Удалить">✕</button>
+          </div>
+        </td>
+      </tr>`;
+    }).join('');
+  }
+
+  /* ---------- Счётчики ---------- */
+  function updateCounters() {
+    // всего записей
+    $('counter').textContent = `${maps.length} ${plural(maps.length)}`;
+
+    // без локальной картинки
+    let noLocal = 0;
+    maps.forEach(m => {
+      const st = statusCache.get(mapKey(m));
+      if (st && st.local === false) noLocal++;
+    });
+    const noImgEl = $('noImgCount');
+    if (noLocal > 0) { noImgEl.textContent = noLocal; noImgEl.style.display = ''; }
+    else { noImgEl.style.display = 'none'; }
+
+    // новые карты
+    let newCount = 0;
+    maps.forEach(m => { if (newKeys.has(mapKey(m))) newCount++; });
+    const newEl = $('newCount');
+    if (newCount > 0) { newEl.textContent = newCount; newEl.style.display = ''; }
+    else { newEl.style.display = 'none'; }
+  }
+
+  function plural(n) {
+    const a = n % 10, b = n % 100;
+    if (a === 1 && b !== 11) return 'запись';
+    if (a >= 2 && a <= 4 && (b < 12 || b > 14)) return 'записи';
+    return 'записей';
+  }
+
+  /* ---------- Форма ---------- */
+  function formData() {
+    return normalize({
+      mapname:    $('mapname').value,
+      coursename: $('coursename').value,
+      courseid:   $('courseid').value,
+      workshopid: $('workshopid').value,
+      ckznubtier: $('ckznubtier').value,
+      ckzprotier: $('ckzprotier').value,
+      vnlnubtier: $('vnlnubtier').value,
+      vnlprotier: $('vnlprotier').value
+    });
+  }
+
+  function fillForm(m) {
+    $('mapname').value    = m.mapname;
+    $('coursename').value = m.coursename;
+    $('courseid').value   = m.courseid;
+    $('workshopid').value = m.workshopid;
+    $('ckznubtier').value = m.ckznubtier;
+    $('ckzprotier').value = m.ckzprotier;
+    $('vnlnubtier').value = m.vnlnubtier;
+    $('vnlprotier').value = m.vnlprotier;
+    updatePreview();
+  }
+
+  function resetForm() {
+    editIndex = -1;
+    $('mapForm').reset();
+    $('coursename').value = 'Main';
+    $('courseid').value = 1;
+    $('ckznubtier').value = 1;
+    $('ckzprotier').value = 1;
+    $('vnlnubtier').value = 1;
+    $('vnlprotier').value = 1;
+    $('formTitle').textContent = 'Добавить карту';
+    $('btnSubmit').textContent = 'Добавить';
+    $('btnCancel').disabled = true;
+    updatePreview();
+  }
+
+  /* ---------- Переходы ---------- */
+  async function touch() {
+    save();
+    render();
+    updateCounters();
+    // пробуем неизвестные картинки в фоне, потом обновляем UI
+    const unknown = maps.filter(m => !statusCache.has(mapKey(m)));
+    if (unknown.length) {
+      await Promise.all(unknown.map(ensureStatus));
+      render();
+      updateCounters();
+    }
+  }
+
+  /* ---------- События формы ---------- */
+  $('mapForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const data = formData();
+
+    if (!data.mapname)    return toast('Укажи mapname', 'err');
+    if (!data.workshopid) return toast('Укажи workshopid', 'err');
+
+    const dup = maps.findIndex((m, i) =>
+      m.mapname.toLowerCase() === data.mapname.toLowerCase() &&
+      Number(m.courseid) === Number(data.courseid) && i !== editIndex
+    );
+
+    if (editIndex === -1) {
+      if (dup !== -1) return toast('Такая карта с этим courseid уже есть', 'err');
+      maps.push(data);
+      newKeys.add(mapKey(data));
+      persistNew();
+      toast('Добавлено: ' + data.mapname, 'ok');
+    } else {
+      if (dup !== -1) return toast('Конфликт: такая карта уже есть', 'err');
+      const oldKey = mapKey(maps[editIndex]);
+      maps[editIndex] = data;
+      const newKey = mapKey(data);
+      if (newKeys.has(oldKey)) {
+        newKeys.delete(oldKey);
+        newKeys.add(newKey);
+        persistNew();
+      }
+      toast('Обновлено: ' + data.mapname, 'ok');
+    }
+
+    resetForm();
+    touch();
+  });
+
+  $('btnCancel').addEventListener('click', resetForm);
+
+  ['mapname', 'courseid'].forEach(id =>
+    $(id).addEventListener('input', updatePreview));
+
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape') {
+      if ($('discordModal').classList.contains('show')) closeModal();
+      else if (editIndex !== -1) resetForm();
+    }
+  });
+
+  /* ---------- Действия со списком ---------- */
+  document.querySelector('#mapsTable tbody').addEventListener('click', e => {
+    const btn = e.target.closest('button[data-act]');
+    if (!btn) return;
+    const i = Number(btn.dataset.i);
+
+    if (btn.dataset.act === 'edit') {
+      editIndex = i;
+      fillForm(maps[i]);
+      $('formTitle').textContent = 'Редактировать карту';
+      $('btnSubmit').textContent = 'Сохранить';
+      $('btnCancel').disabled = false;
+      $('mapname').focus();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    if (btn.dataset.act === 'del') {
+      if (!confirm(`Удалить «${maps[i].mapname}» (course ${maps[i].courseid})?`)) return;
+      const key = mapKey(maps[i]);
+      newKeys.delete(key);
+      persistNew();
+      maps.splice(i, 1);
+      if (editIndex === i) resetForm();
+      else if (editIndex > i) editIndex--;
+      touch();
+      toast('Удалено', 'ok');
+    }
+  });
+
+  $('search').addEventListener('input', e => {
+    searchQuery = e.target.value.trim();
+    render();
+  });
+
+  $('btnFilterNoImg').addEventListener('click', () => {
+    filterNoImg = !filterNoImg;
+    $('btnFilterNoImg').classList.toggle('active', filterNoImg);
+    render();
+  });
+
+  $('btnClear').addEventListener('click', () => {
+    if (!maps.length) return;
+    if (!confirm('Удалить ВСЕ записи? Действие необратимо.')) return;
+    maps = [];
+    newKeys.clear();
+    persistNew();
+    save();
+    resetForm();
+    render();
+    updateCounters();
+    toast('Список очищен', 'ok');
+  });
+
+  /* ---------- Discord ---------- */
+  function openDiscordModal() {
+    const list = maps.filter(m => newKeys.has(mapKey(m)) && Number(m.courseid) === 1);
+    if (!list.length) {
+      toast('Нет новых карт с courseid = 1', 'err');
+      return;
+    }
+    const lines = list.map(m => `${m.mapname} (Tier ${m.ckznubtier})`);
+    const text = `Добавил карты\n\`\`\`\n${lines.join('\n')}\n\`\`\``;
+    $('discordOutput').value = text;
+    $('discordModal').classList.add('show');
+  }
+  function closeModal() { $('discordModal').classList.remove('show'); }
+
+  $('btnDiscord').addEventListener('click', openDiscordModal);
+  $('btnCloseModal').addEventListener('click', closeModal);
+  $('discordModal').addEventListener('click', e => {
+    if (e.target === $('discordModal')) closeModal();
+  });
+
+  $('btnCopyDiscord').addEventListener('click', async () => {
+    const text = $('discordOutput').value;
+    try {
+      await navigator.clipboard.writeText(text);
+      toast('Скопировано в буфер', 'ok');
+    } catch (e) {
+      $('discordOutput').select();
+      document.execCommand('copy');
+      toast('Скопировано', 'ok');
+    }
+  });
+
+  $('btnClearNew').addEventListener('click', () => {
+    if (!confirm('Сбросить флаг «новые» у всех карт?')) return;
+    newKeys.clear();
+    persistNew();
+    closeModal();
+    render();
+    updateCounters();
+    toast('Флаг «новые» сброшен', 'ok');
+  });
+
+  /* ---------- Экспорт / импорт ---------- */
+  function downloadJSON() {
+    if (!maps.length) return toast('Список пуст', 'err');
+    const blob = new Blob([JSON.stringify(maps, null, 2)], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url; a.download = 'maps.json';
+    document.body.appendChild(a); a.click(); a.remove();
+    URL.revokeObjectURL(url);
+    toast('maps.json скачан', 'ok');
+  }
+
+  async function copyJSON() {
+    if (!maps.length) return toast('Список пуст', 'err');
+    const text = JSON.stringify(maps, null, 2);
+    try {
+      await navigator.clipboard.writeText(text);
+      toast('JSON скопирован', 'ok');
+    } catch (e) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta); ta.select();
+      document.execCommand('copy'); ta.remove();
+      toast('JSON скопирован', 'ok');
+    }
+  }
+
+  $('btnDownload').addEventListener('click', downloadJSON);
+  $('btnCopy').addEventListener('click', copyJSON);
+  $('btnImport').addEventListener('click', () => $('fileInput').click());
+
+  $('fileInput').addEventListener('change', e => {
+    const file = e.target.files[0];
+    if (!file) return;
+    const reader = new FileReader();
+    reader.onload = () => {
+      try {
+        const parsed = JSON.parse(reader.result);
+        if (!Array.isArray(parsed)) throw new Error('Ожидался массив');
+        const replace = !maps.length || confirm(
+          `Импортировано ${parsed.length} записей.\n\nOK — заменить текущий список\nОтмена — добавить к текущему`
+        );
+        const incoming = parsed.map(normalize);
+        if (replace) {
+          maps = incoming;
+          newKeys.clear();
+          persistNew();
+        } else {
+          maps = maps.concat(incoming);
+        }
+        save();
+        resetForm();
+        touch();
+        toast(`Импортировано: ${incoming.length}`, 'ok');
+      } catch (err) {
+        toast('Ошибка чтения JSON: ' + err.message, 'err');
+      }
+    };
+    reader.readAsText(file);
+    e.target.value = '';
+  });
+
+  /* ---------- Старт ---------- */
+  init();
+})();
+</script>
+</body>
+</html>

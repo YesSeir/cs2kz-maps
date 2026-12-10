@@ -588,9 +588,9 @@
     "courseid": 1,
     "workshopid": "3458637330",
     "ckznubtier": 6,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_blackness.jpg"
   },
   {
@@ -676,9 +676,9 @@
     "courseid": 1,
     "workshopid": "3591354316",
     "ckznubtier": 2,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_boonies.jpg"
   },
   {
@@ -709,9 +709,9 @@
     "courseid": 1,
     "workshopid": "3640501419",
     "ckznubtier": 6,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_bozo.jpg"
   },
   {
@@ -742,10 +742,10 @@
     "courseid": 1,
     "workshopid": "3784083927",
     "ckznubtier": 6,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
-    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/.jpg"
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_candybober.jpg"
   },
   {
     "mapname": "kz_catalyst",
@@ -755,7 +755,7 @@
     "ckznubtier": 3,
     "ckzprotier": 3,
     "vnlnubtier": 6,
-    "vnlprotier": 0,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_catalyst.jpg"
   },
   {
@@ -776,8 +776,8 @@
     "workshopid": "3589491201",
     "ckznubtier": 1,
     "ckzprotier": 1,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_cellblock.jpg"
   },
   {
@@ -786,9 +786,9 @@
     "courseid": 1,
     "workshopid": "3777979474",
     "ckznubtier": 2,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_cf_chasm.jpg"
   },
   {
@@ -797,9 +797,9 @@
     "courseid": 2,
     "workshopid": "3777979474",
     "ckznubtier": 2,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_cf_chasm_2.jpg"
   },
   {
@@ -831,8 +831,8 @@
     "workshopid": "3631450661",
     "ckznubtier": 3,
     "ckzprotier": 3,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_cf_slide.jpg"
   },
   {
@@ -853,8 +853,8 @@
     "workshopid": "3631450661",
     "ckznubtier": 3,
     "ckzprotier": 3,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_cf_slide_3.jpg"
   },
   {
@@ -907,9 +907,9 @@
     "courseid": 1,
     "workshopid": "3461775578",
     "ckznubtier": 6,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_chloroplast.jpg"
   },
   {
@@ -918,9 +918,9 @@
     "courseid": 1,
     "workshopid": "3777707694",
     "ckznubtier": 8,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_claustrolapse.jpg"
   },
   {
@@ -929,7 +929,7 @@
     "courseid": 1,
     "workshopid": "3753577696",
     "ckznubtier": 5,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_claustrophilia.jpg"
@@ -940,7 +940,7 @@
     "courseid": 1,
     "workshopid": "3691546808",
     "ckznubtier": 7,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_claustrophobia.jpg"
@@ -951,10 +951,10 @@
     "courseid": 1,
     "workshopid": "3782229260",
     "ckznubtier": 6,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
-    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/.jpg"
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_claustroscend.jpg"
   },
   {
     "mapname": "kz_colors",
@@ -973,7 +973,7 @@
     "courseid": 1,
     "workshopid": "3717033895",
     "ckznubtier": 6,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_columns.jpg"
@@ -985,8 +985,8 @@
     "workshopid": "3329139574",
     "ckznubtier": 2,
     "ckzprotier": 2,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_combobreaker.jpg"
   },
   {
@@ -1017,9 +1017,9 @@
     "courseid": 3,
     "workshopid": "3755515861",
     "ckznubtier": 4,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_communitybhop_3.jpg"
   },
   {
@@ -1127,9 +1127,9 @@
     "courseid": 13,
     "workshopid": "3755515861",
     "ckznubtier": 4,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_communitybhop_13.jpg"
   },
   {
@@ -1138,9 +1138,9 @@
     "courseid": 14,
     "workshopid": "3755515861",
     "ckznubtier": 4,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_communitybhop_14.jpg"
   },
   {
@@ -1171,9 +1171,9 @@
     "courseid": 1,
     "workshopid": "3455289829",
     "ckznubtier": 2,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 5,
-    "vnlprotier": 0,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_communityblock.jpg"
   },
   {
@@ -1402,9 +1402,9 @@
     "courseid": 1,
     "workshopid": "3202427394",
     "ckznubtier": 5,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_communityjump3.jpg"
   },
   {
@@ -1435,10 +1435,10 @@
     "courseid": 1,
     "workshopid": "3796009853",
     "ckznubtier": 6,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
-    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/.jpg"
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_continuum.jpg"
   },
   {
     "mapname": "kz_cruise",
@@ -1457,7 +1457,7 @@
     "courseid": 1,
     "workshopid": "3768942476",
     "ckznubtier": 5,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_cryoheaven.jpg"
@@ -1468,9 +1468,9 @@
     "courseid": 1,
     "workshopid": "3773925856",
     "ckznubtier": 8,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_cryomania.jpg"
   },
   {
@@ -1479,9 +1479,9 @@
     "courseid": 1,
     "workshopid": "3497876903",
     "ckznubtier": 5,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_custos.jpg"
   },
   {
@@ -1502,8 +1502,8 @@
     "workshopid": "3280262338",
     "ckznubtier": 2,
     "ckzprotier": 2,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_dam.jpg"
   },
   {
@@ -1512,10 +1512,10 @@
     "courseid": 1,
     "workshopid": "3792822126",
     "ckznubtier": 2,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
-    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/.jpg"
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_dankality.jpg"
   },
   {
     "mapname": "kz_dejavu",
@@ -1523,9 +1523,9 @@
     "courseid": 1,
     "workshopid": "3448441395",
     "ckznubtier": 3,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 6,
-    "vnlprotier": 0,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_dejavu.jpg"
   },
   {
@@ -1535,8 +1535,8 @@
     "workshopid": "3346247176",
     "ckznubtier": 4,
     "ckzprotier": 4,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_demonhours.jpg"
   },
   {
@@ -1545,9 +1545,9 @@
     "courseid": 1,
     "workshopid": "3354073065",
     "ckznubtier": 5,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_dethroned.jpg"
   },
   {
@@ -1556,9 +1556,9 @@
     "courseid": 1,
     "workshopid": "3291309096",
     "ckznubtier": 5,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_deuxme.jpg"
   },
   {
@@ -1655,9 +1655,9 @@
     "courseid": 1,
     "workshopid": "3618502564",
     "ckznubtier": 6,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_drunkards.jpg"
   },
   {
@@ -1732,9 +1732,9 @@
     "courseid": 1,
     "workshopid": "3350183413",
     "ckznubtier": 4,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_epiphany_v2.jpg"
   },
   {
@@ -1743,10 +1743,10 @@
     "courseid": 1,
     "workshopid": "3800050651",
     "ckznubtier": 6,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
-    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/.jpg"
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_erratum.jpg"
   },
   {
     "mapname": "kz_erratum",
@@ -1754,10 +1754,10 @@
     "courseid": 2,
     "workshopid": "3800050651",
     "ckznubtier": 5,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
-    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/.jpg"
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_erratum_2.jpg"
   },
   {
     "mapname": "kz_evelor",
@@ -1765,10 +1765,10 @@
     "courseid": 1,
     "workshopid": "3785879853",
     "ckznubtier": 6,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
-    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/.jpg"
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_evelor.jpg"
   },
   {
     "mapname": "kz_ezalpin",
@@ -1776,9 +1776,9 @@
     "courseid": 1,
     "workshopid": "3741414191",
     "ckznubtier": 2,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_ezalpin.jpg"
   },
   {
@@ -1800,7 +1800,7 @@
     "ckznubtier": 3,
     "ckzprotier": 3,
     "vnlnubtier": 5,
-    "vnlprotier": 0,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_fastcombomap.jpg"
   },
   {
@@ -1809,7 +1809,7 @@
     "courseid": 1,
     "workshopid": "3716245104",
     "ckznubtier": 3,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_fastcombowombo_v2.jpg"
@@ -1831,9 +1831,9 @@
     "courseid": 1,
     "workshopid": "3606687424",
     "ckznubtier": 4,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_forgotten.jpg"
   },
   {
@@ -1842,9 +1842,9 @@
     "courseid": 2,
     "workshopid": "3606687424",
     "ckznubtier": 3,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_forgotten_2.jpg"
   },
   {
@@ -1864,9 +1864,9 @@
     "courseid": 1,
     "workshopid": "3499868617",
     "ckznubtier": 3,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 4,
-    "vnlprotier": 0,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_futureblock.jpg"
   },
   {
@@ -1897,7 +1897,7 @@
     "courseid": 1,
     "workshopid": "3072744536",
     "ckznubtier": 5,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_ggsh.jpg"
@@ -2029,7 +2029,7 @@
     "courseid": 1,
     "workshopid": "3767757448",
     "ckznubtier": 5,
-    "ckzprotier": 0,
+    "ckzprotier": 6,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_sc_ruins.jpg"
@@ -2040,9 +2040,9 @@
     "courseid": 1,
     "workshopid": "3766436460",
     "ckznubtier": 5,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_sc_surf.jpg"
   },
   {
@@ -2051,7 +2051,7 @@
     "courseid": 1,
     "workshopid": "3082144971",
     "ckznubtier": 6,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_spy.jpg"
@@ -2074,8 +2074,8 @@
     "workshopid": "3547715518",
     "ckznubtier": 4,
     "ckzprotier": 4,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_haste.jpg"
   },
   {
@@ -2096,8 +2096,8 @@
     "workshopid": "3764764383",
     "ckznubtier": 4,
     "ckzprotier": 4,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_hb_kuu.jpg"
   },
   {
@@ -2117,9 +2117,9 @@
     "courseid": 1,
     "workshopid": "3640800017",
     "ckznubtier": 4,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_headbongo.jpg"
   },
   {
@@ -2129,8 +2129,8 @@
     "workshopid": "3640800017",
     "ckznubtier": 3,
     "ckzprotier": 3,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_headbongo_2.jpg"
   },
   {
@@ -2140,8 +2140,8 @@
     "workshopid": "3538587295",
     "ckznubtier": 3,
     "ckzprotier": 3,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_hereafter.jpg"
   },
   {
@@ -2159,18 +2159,18 @@
     "mapname": "kz_hitech",
     "coursename": "Main",
     "courseid": 1,
-    "workshopid": "3411324243",
+    "workshopid": "3841711501",
     "ckznubtier": 5,
-    "ckzprotier": 0,
+    "ckzprotier": 5,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_hitech.jpg"
   },
   {
     "mapname": "kz_hitech",
-    "coursename": "Bonus",
+    "coursename": "Bonus1",
     "courseid": 2,
-    "workshopid": "3411324243",
+    "workshopid": "3841711501",
     "ckznubtier": 3,
     "ckzprotier": 3,
     "vnlnubtier": 10,
@@ -2181,7 +2181,7 @@
     "mapname": "kz_hitech",
     "coursename": "Bonus2",
     "courseid": 3,
-    "workshopid": "3411324243",
+    "workshopid": "3841711501",
     "ckznubtier": 3,
     "ckzprotier": 3,
     "vnlnubtier": 10,
@@ -2194,7 +2194,7 @@
     "courseid": 1,
     "workshopid": "3455113833",
     "ckznubtier": 5,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_hoist.jpg"
@@ -2227,9 +2227,9 @@
     "courseid": 1,
     "workshopid": "3686875513",
     "ckznubtier": 3,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_holyspace.jpg"
   },
   {
@@ -2238,9 +2238,9 @@
     "courseid": 1,
     "workshopid": "3468551503",
     "ckznubtier": 3,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_hopeless.jpg"
   },
   {
@@ -2293,9 +2293,9 @@
     "courseid": 1,
     "workshopid": "3540504141",
     "ckznubtier": 3,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_htraeton.jpg"
   },
   {
@@ -2304,9 +2304,9 @@
     "courseid": 1,
     "workshopid": "3462643414",
     "ckznubtier": 3,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_hystria.jpg"
   },
   {
@@ -2326,9 +2326,9 @@
     "courseid": 1,
     "workshopid": "3445782360",
     "ckznubtier": 3,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 5,
-    "vnlprotier": 0,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_illusion_gfix.jpg"
   },
   {
@@ -2348,9 +2348,9 @@
     "courseid": 1,
     "workshopid": "3540048433",
     "ckznubtier": 3,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_interspacial.jpg"
   },
   {
@@ -2370,9 +2370,9 @@
     "courseid": 1,
     "workshopid": "3467670838",
     "ckznubtier": 4,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_itz_updown.jpg"
   },
   {
@@ -2480,9 +2480,9 @@
     "courseid": 1,
     "workshopid": "3735011162",
     "ckznubtier": 6,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_kiwi_cod.jpg"
   },
   {
@@ -2503,8 +2503,8 @@
     "workshopid": "3641262065",
     "ckznubtier": 3,
     "ckzprotier": 4,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_kiwi_lars.jpg"
   },
   {
@@ -2524,9 +2524,9 @@
     "courseid": 1,
     "workshopid": "3639887112",
     "ckznubtier": 1,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_kiwibridge.jpg"
   },
   {
@@ -2535,9 +2535,9 @@
     "courseid": 1,
     "workshopid": "3777567465",
     "ckznubtier": 6,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_kiwichthonic.jpg"
   },
   {
@@ -2613,8 +2613,8 @@
     "workshopid": "3530161696",
     "ckznubtier": 3,
     "ckzprotier": 5,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_kiwideath_5.jpg"
   },
   {
@@ -2623,10 +2623,10 @@
     "courseid": 1,
     "workshopid": "3799106041",
     "ckznubtier": 6,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
-    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/.jpg"
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_kiwidesecration.jpg"
   },
   {
     "mapname": "kz_kiwiexophoric",
@@ -2634,7 +2634,7 @@
     "courseid": 1,
     "workshopid": "3605180671",
     "ckznubtier": 7,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_kiwiexophoric.jpg"
@@ -2645,9 +2645,9 @@
     "courseid": 2,
     "workshopid": "3605180671",
     "ckznubtier": 1,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_kiwiexophoric_2.jpg"
   },
   {
@@ -2667,9 +2667,9 @@
     "courseid": 4,
     "workshopid": "3605180671",
     "ckznubtier": 2,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_kiwiexophoric_4.jpg"
   },
   {
@@ -2678,9 +2678,9 @@
     "courseid": 5,
     "workshopid": "3605180671",
     "ckznubtier": 1,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_kiwiexophoric_5.jpg"
   },
   {
@@ -2689,9 +2689,9 @@
     "courseid": 1,
     "workshopid": "3551310998",
     "ckznubtier": 7,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_kiwiexultation.jpg"
   },
   {
@@ -2700,9 +2700,9 @@
     "courseid": 1,
     "workshopid": "3642763915",
     "ckznubtier": 1,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_kiwifactory.jpg"
   },
   {
@@ -2722,9 +2722,9 @@
     "courseid": 1,
     "workshopid": "3734654617",
     "ckznubtier": 6,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_kiwifrozen.jpg"
   },
   {
@@ -2734,8 +2734,8 @@
     "workshopid": "3422410968",
     "ckznubtier": 6,
     "ckzprotier": 6,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_kiwimind.jpg"
   },
   {
@@ -2822,8 +2822,8 @@
     "workshopid": "3687526805",
     "ckznubtier": 2,
     "ckzprotier": 2,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_kiwinoumena.jpg"
   },
   {
@@ -2833,8 +2833,8 @@
     "workshopid": "3687526805",
     "ckznubtier": 1,
     "ckzprotier": 1,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_kiwinoumena_2.jpg"
   },
   {
@@ -2844,8 +2844,8 @@
     "workshopid": "3687526805",
     "ckznubtier": 1,
     "ckzprotier": 1,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_kiwinoumena_3.jpg"
   },
   {
@@ -2855,8 +2855,8 @@
     "workshopid": "3687526805",
     "ckznubtier": 1,
     "ckzprotier": 2,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_kiwinoumena_4.jpg"
   },
   {
@@ -2865,9 +2865,9 @@
     "courseid": 1,
     "workshopid": "3633819004",
     "ckznubtier": 2,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 4,
-    "vnlprotier": 0,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_kiwionerous.jpg"
   },
   {
@@ -2877,8 +2877,8 @@
     "workshopid": "3633819004",
     "ckznubtier": 2,
     "ckzprotier": 2,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_kiwionerous_2.jpg"
   },
   {
@@ -2887,9 +2887,9 @@
     "courseid": 1,
     "workshopid": "3642745614",
     "ckznubtier": 2,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_kiwiparadise.jpg"
   },
   {
@@ -2909,7 +2909,7 @@
     "courseid": 1,
     "workshopid": "3553951681",
     "ckznubtier": 6,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_kiwiqualia.jpg"
@@ -2920,7 +2920,7 @@
     "courseid": 1,
     "workshopid": "3641384554",
     "ckznubtier": 8,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_kiwislide.jpg"
@@ -2942,9 +2942,9 @@
     "courseid": 1,
     "workshopid": "3746027600",
     "ckznubtier": 2,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_kiwispin.jpg"
   },
   {
@@ -2975,9 +2975,9 @@
     "courseid": 1,
     "workshopid": "3639168180",
     "ckznubtier": 2,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_kiwitown.jpg"
   },
   {
@@ -2997,9 +2997,9 @@
     "courseid": 1,
     "workshopid": "3688917871",
     "ckznubtier": 2,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 3,
-    "vnlprotier": 0,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_koncrete.jpg"
   },
   {
@@ -3030,7 +3030,7 @@
     "courseid": 1,
     "workshopid": "3441683786",
     "ckznubtier": 6,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_kukkojapallokidutus.jpg"
@@ -3074,9 +3074,9 @@
     "courseid": 1,
     "workshopid": "3604165604",
     "ckznubtier": 5,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_kzro_mountainroad.jpg"
   },
   {
@@ -3118,7 +3118,7 @@
     "courseid": 1,
     "workshopid": "3234811937",
     "ckznubtier": 5,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_ladderdespair.jpg"
@@ -3140,7 +3140,7 @@
     "courseid": 1,
     "workshopid": "3236545332",
     "ckznubtier": 5,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_ladderhell.jpg"
@@ -3163,8 +3163,8 @@
     "workshopid": "3522572048",
     "ckznubtier": 2,
     "ckzprotier": 2,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_lego.jpg"
   },
   {
@@ -3195,7 +3195,7 @@
     "courseid": 1,
     "workshopid": "3747717986",
     "ckznubtier": 6,
-    "ckzprotier": 0,
+    "ckzprotier": 7,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_liminal_geode.jpg"
@@ -3206,7 +3206,7 @@
     "courseid": 1,
     "workshopid": "3352277813",
     "ckznubtier": 6,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_lionheart.jpg"
@@ -3262,8 +3262,8 @@
     "workshopid": "3682616298",
     "ckznubtier": 3,
     "ckzprotier": 3,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_longjumps_easy.jpg"
   },
   {
@@ -3283,7 +3283,7 @@
     "courseid": 1,
     "workshopid": "3072699538",
     "ckznubtier": 6,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_ltt.jpg"
@@ -3306,8 +3306,8 @@
     "workshopid": "3218634538",
     "ckznubtier": 2,
     "ckzprotier": 2,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_lust.jpg"
   },
   {
@@ -3317,8 +3317,8 @@
     "workshopid": "3461550188",
     "ckznubtier": 4,
     "ckzprotier": 4,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_luv_less.jpg"
   },
   {
@@ -3338,7 +3338,7 @@
     "courseid": 1,
     "workshopid": "3599637784",
     "ckznubtier": 6,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_maga.jpg"
@@ -3349,10 +3349,10 @@
     "courseid": 1,
     "workshopid": "3759771524",
     "ckznubtier": 2,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
-    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/.jpg"
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_maldives.jpg"
   },
   {
     "mapname": "kz_mandelbrot",
@@ -3361,8 +3361,8 @@
     "workshopid": "3480216540",
     "ckznubtier": 4,
     "ckzprotier": 4,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_mandelbrot.jpg"
   },
   {
@@ -3371,9 +3371,9 @@
     "courseid": 1,
     "workshopid": "3724196243",
     "ckznubtier": 2,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_maze.jpg"
   },
   {
@@ -3382,7 +3382,7 @@
     "courseid": 1,
     "workshopid": "3483491673",
     "ckznubtier": 7,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_mazemerized.jpg"
@@ -3415,9 +3415,9 @@
     "courseid": 1,
     "workshopid": "3600205192",
     "ckznubtier": 3,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_mediumcastle.jpg"
   },
   {
@@ -3427,8 +3427,8 @@
     "workshopid": "3600205192",
     "ckznubtier": 1,
     "ckzprotier": 1,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_mediumcastle_2.jpg"
   },
   {
@@ -3448,7 +3448,7 @@
     "courseid": 4,
     "workshopid": "3600205192",
     "ckznubtier": 6,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_mediumcastle_4.jpg"
@@ -3481,9 +3481,9 @@
     "courseid": 1,
     "workshopid": "3630764930",
     "ckznubtier": 5,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_mess.jpg"
   },
   {
@@ -3492,10 +3492,10 @@
     "courseid": 1,
     "workshopid": "3804160783",
     "ckznubtier": 6,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
-    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/.jpg"
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_mieszaneuczucia.jpg"
   },
   {
     "mapname": "kz_minecraft_village",
@@ -3536,7 +3536,7 @@
     "courseid": 1,
     "workshopid": "3442279720",
     "ckznubtier": 7,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_monstrosity.jpg"
@@ -3547,7 +3547,7 @@
     "courseid": 2,
     "workshopid": "3442279720",
     "ckznubtier": 7,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_monstrosity_2.jpg"
@@ -3558,7 +3558,7 @@
     "courseid": 1,
     "workshopid": "3462474928",
     "ckznubtier": 7,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_moon_fix.jpg"
@@ -3570,8 +3570,8 @@
     "workshopid": "3287653784",
     "ckznubtier": 3,
     "ckzprotier": 3,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_moonlight.jpg"
   },
   {
@@ -3613,9 +3613,9 @@
     "courseid": 1,
     "workshopid": "3724081929",
     "ckznubtier": 6,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_movemovemove.jpg"
   },
   {
@@ -3679,9 +3679,9 @@
     "courseid": 1,
     "workshopid": "3461115770",
     "ckznubtier": 4,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_nightcastle.jpg"
   },
   {
@@ -3701,9 +3701,9 @@
     "courseid": 1,
     "workshopid": "3637362685",
     "ckznubtier": 2,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_noir.jpg"
   },
   {
@@ -3712,9 +3712,9 @@
     "courseid": 1,
     "workshopid": "3077122656",
     "ckznubtier": 4,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_nomibo.jpg"
   },
   {
@@ -3723,7 +3723,7 @@
     "courseid": 1,
     "workshopid": "3159507211",
     "ckznubtier": 7,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_notmute.jpg"
@@ -3734,9 +3734,9 @@
     "courseid": 1,
     "workshopid": "3733142798",
     "ckznubtier": 3,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_oasis.jpg"
   },
   {
@@ -3745,18 +3745,18 @@
     "courseid": 1,
     "workshopid": "3332796414",
     "ckznubtier": 2,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_obsidian.jpg"
   },
   {
     "mapname": "kz_okaychamp",
     "coursename": "Main",
     "courseid": 1,
-    "workshopid": "3430093272",
+    "workshopid": "3830792499",
     "ckznubtier": 5,
-    "ckzprotier": 0,
+    "ckzprotier": 5,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_okaychamp.jpg"
@@ -3767,7 +3767,7 @@
     "courseid": 1,
     "workshopid": "3595493972",
     "ckznubtier": 4,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_old_depression.jpg"
@@ -3776,9 +3776,9 @@
     "mapname": "kz_oloramasa",
     "coursename": "Main",
     "courseid": 1,
-    "workshopid": "3421622610",
+    "workshopid": "3848508802",
     "ckznubtier": 6,
-    "ckzprotier": 0,
+    "ckzprotier": 7,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_oloramasa.jpg"
@@ -3789,9 +3789,9 @@
     "courseid": 1,
     "workshopid": "3333177952",
     "ckznubtier": 3,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_onlime.jpg"
   },
   {
@@ -3932,9 +3932,9 @@
     "courseid": 1,
     "workshopid": "3349672933",
     "ckznubtier": 2,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 7,
-    "vnlprotier": 0,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_opus.jpg"
   },
   {
@@ -3943,9 +3943,9 @@
     "courseid": 1,
     "workshopid": "3598215482",
     "ckznubtier": 3,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_orbolution_v2.jpg"
   },
   {
@@ -3954,9 +3954,9 @@
     "courseid": 1,
     "workshopid": "3463558904",
     "ckznubtier": 3,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 3,
-    "vnlprotier": 0,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_otakuroom_v3.jpg"
   },
   {
@@ -3987,7 +3987,7 @@
     "courseid": 1,
     "workshopid": "3441144088",
     "ckznubtier": 6,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_p1.jpg"
@@ -3998,9 +3998,9 @@
     "courseid": 1,
     "workshopid": "3276365521",
     "ckznubtier": 2,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 5,
-    "vnlprotier": 0,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_paradise.jpg"
   },
   {
@@ -4009,7 +4009,7 @@
     "courseid": 1,
     "workshopid": "3467509619",
     "ckznubtier": 7,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_pendulum.jpg"
@@ -4020,9 +4020,9 @@
     "courseid": 1,
     "workshopid": "3544382849",
     "ckznubtier": 5,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_persona_is_a_furry.jpg"
   },
   {
@@ -4031,9 +4031,9 @@
     "courseid": 2,
     "workshopid": "3544382849",
     "ckznubtier": 5,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_persona_is_a_furry_2.jpg"
   },
   {
@@ -4042,9 +4042,9 @@
     "courseid": 3,
     "workshopid": "3544382849",
     "ckznubtier": 5,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_persona_is_a_furry_3.jpg"
   },
   {
@@ -4053,9 +4053,9 @@
     "courseid": 4,
     "workshopid": "3544382849",
     "ckznubtier": 5,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_persona_is_a_furry_4.jpg"
   },
   {
@@ -4064,9 +4064,9 @@
     "courseid": 5,
     "workshopid": "3544382849",
     "ckznubtier": 5,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_persona_is_a_furry_5.jpg"
   },
   {
@@ -4108,9 +4108,9 @@
     "courseid": 1,
     "workshopid": "3579252354",
     "ckznubtier": 2,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_powerblock.jpg"
   },
   {
@@ -4119,9 +4119,9 @@
     "courseid": 1,
     "workshopid": "3557835615",
     "ckznubtier": 6,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_procrastination_f.jpg"
   },
   {
@@ -4130,7 +4130,7 @@
     "courseid": 2,
     "workshopid": "3557835615",
     "ckznubtier": 6,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_procrastination_f_2.jpg"
@@ -4185,7 +4185,7 @@
     "courseid": 1,
     "workshopid": "3465695562",
     "ckznubtier": 7,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_psychosomatic.jpg"
@@ -4196,9 +4196,9 @@
     "courseid": 1,
     "workshopid": "3741023016",
     "ckznubtier": 2,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_psyk.jpg"
   },
   {
@@ -4207,9 +4207,9 @@
     "courseid": 2,
     "workshopid": "3741023016",
     "ckznubtier": 3,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_psyk_2.jpg"
   },
   {
@@ -4218,7 +4218,7 @@
     "courseid": 1,
     "workshopid": "3715954240",
     "ckznubtier": 5,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_qweasdzxc.jpg"
@@ -4240,7 +4240,7 @@
     "courseid": 1,
     "workshopid": "3422921268",
     "ckznubtier": 7,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_rarkovosis.jpg"
@@ -4273,9 +4273,9 @@
     "courseid": 4,
     "workshopid": "3422921268",
     "ckznubtier": 6,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_rarkovosis_4.jpg"
   },
   {
@@ -4328,9 +4328,9 @@
     "courseid": 1,
     "workshopid": "3241944666",
     "ckznubtier": 3,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_rc_femboy.jpg"
   },
   {
@@ -4339,9 +4339,9 @@
     "courseid": 1,
     "workshopid": "3072219045",
     "ckznubtier": 2,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_rc_stonehenge.jpg"
   },
   {
@@ -4350,9 +4350,9 @@
     "courseid": 1,
     "workshopid": "3083509404",
     "ckznubtier": 2,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_rc_twotowers.jpg"
   },
   {
@@ -4361,7 +4361,7 @@
     "courseid": 1,
     "workshopid": "3478320726",
     "ckznubtier": 4,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_rectangle.jpg"
@@ -4416,9 +4416,9 @@
     "courseid": 1,
     "workshopid": "3421030265",
     "ckznubtier": 2,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 4,
-    "vnlprotier": 0,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_retreat.jpg"
   },
   {
@@ -4438,7 +4438,7 @@
     "courseid": 1,
     "workshopid": "3461578696",
     "ckznubtier": 6,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_retribution_v2_final.jpg"
@@ -4449,7 +4449,7 @@
     "courseid": 1,
     "workshopid": "3456225822",
     "ckznubtier": 6,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_rlk.jpg"
@@ -4460,9 +4460,9 @@
     "courseid": 1,
     "workshopid": "3294243116",
     "ckznubtier": 2,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_rome.jpg"
   },
   {
@@ -4658,9 +4658,9 @@
     "courseid": 1,
     "workshopid": "3740276616",
     "ckznubtier": 3,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_sillyslide_femboylover.jpg"
   },
   {
@@ -4669,9 +4669,9 @@
     "courseid": 2,
     "workshopid": "3740276616",
     "ckznubtier": 5,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_sillyslide_femboylover_2.jpg"
   },
   {
@@ -4680,9 +4680,9 @@
     "courseid": 1,
     "workshopid": "3645379314",
     "ckznubtier": 3,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_simply_three.jpg"
   },
   {
@@ -4691,7 +4691,7 @@
     "courseid": 1,
     "workshopid": "3078311932",
     "ckznubtier": 6,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_simplyhard.jpg"
@@ -4713,7 +4713,7 @@
     "courseid": 1,
     "workshopid": "3703060683",
     "ckznubtier": 6,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_skiz.jpg"
@@ -4746,7 +4746,7 @@
     "courseid": 1,
     "workshopid": "3560421641",
     "ckznubtier": 6,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_slide_deee.jpg"
@@ -4768,7 +4768,7 @@
     "courseid": 1,
     "workshopid": "3329135256",
     "ckznubtier": 4,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_slide_dydanhomon.jpg"
@@ -4778,10 +4778,10 @@
     "coursename": "Main",
     "courseid": 1,
     "workshopid": "3801640043",
-    "ckznubtier": 3,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckznubtier": 5,
+    "ckzprotier": 5,
+    "vnlnubtier": 10,
+    "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_slide_dydanhomon2.jpg"
   },
   {
@@ -4790,7 +4790,7 @@
     "courseid": 1,
     "workshopid": "3428185106",
     "ckznubtier": 5,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_slide_isnt_kz.jpg"
@@ -4812,7 +4812,7 @@
     "courseid": 2,
     "workshopid": "3536047570",
     "ckznubtier": 5,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_slide_or_dont_2.jpg"
@@ -4823,7 +4823,7 @@
     "courseid": 1,
     "workshopid": "3756328212",
     "ckznubtier": 7,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_slide_purple_x.jpg"
@@ -4834,9 +4834,9 @@
     "courseid": 1,
     "workshopid": "3735455989",
     "ckznubtier": 7,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_slide_svn_extreme.jpg"
   },
   {
@@ -4856,7 +4856,7 @@
     "courseid": 1,
     "workshopid": "3473587380",
     "ckznubtier": 7,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_slowerrun.jpg"
@@ -4867,7 +4867,7 @@
     "courseid": 1,
     "workshopid": "3473295121",
     "ckznubtier": 6,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_slowrun.jpg"
@@ -4878,9 +4878,9 @@
     "courseid": 1,
     "workshopid": "3608061463",
     "ckznubtier": 3,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_smallcastle.jpg"
   },
   {
@@ -4900,7 +4900,7 @@
     "courseid": 1,
     "workshopid": "3604675670",
     "ckznubtier": 7,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_sp1_bloodyljs_v2.jpg"
@@ -4933,7 +4933,7 @@
     "courseid": 1,
     "workshopid": "3685524525",
     "ckznubtier": 7,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_spacemario_xt.jpg"
@@ -4944,9 +4944,9 @@
     "courseid": 1,
     "workshopid": "3352534882",
     "ckznubtier": 2,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 4,
-    "vnlprotier": 0,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_spire.jpg"
   },
   {
@@ -4955,9 +4955,9 @@
     "courseid": 1,
     "workshopid": "3731557970",
     "ckznubtier": 8,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_stacy_xt.jpg"
   },
   {
@@ -4999,10 +4999,10 @@
     "courseid": 1,
     "workshopid": "3789012076",
     "ckznubtier": 7,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
-    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/.jpg"
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_superbober.jpg"
   },
   {
     "mapname": "kz_superstructure",
@@ -5010,9 +5010,9 @@
     "courseid": 1,
     "workshopid": "3266838066",
     "ckznubtier": 3,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_superstructure.jpg"
   },
   {
@@ -5022,8 +5022,8 @@
     "workshopid": "3266838066",
     "ckznubtier": 1,
     "ckzprotier": 2,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_superstructure_2.jpg"
   },
   {
@@ -5055,8 +5055,8 @@
     "workshopid": "3266838066",
     "ckznubtier": 3,
     "ckzprotier": 4,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_superstructure_5.jpg"
   },
   {
@@ -5076,9 +5076,9 @@
     "courseid": 1,
     "workshopid": "3545317362",
     "ckznubtier": 4,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_surf_blue.jpg"
   },
   {
@@ -5098,7 +5098,7 @@
     "courseid": 1,
     "workshopid": "3083714192",
     "ckznubtier": 4,
-    "ckzprotier": 0,
+    "ckzprotier": 5,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_sxb2_cxz.jpg"
@@ -5109,7 +5109,7 @@
     "courseid": 1,
     "workshopid": "3658764063",
     "ckznubtier": 5,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_sxb2_despacito.jpg"
@@ -5131,7 +5131,7 @@
     "courseid": 1,
     "workshopid": "3240801191",
     "ckznubtier": 6,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_sxb2_makabaka.jpg"
@@ -5176,8 +5176,8 @@
     "workshopid": "3107676358",
     "ckznubtier": 4,
     "ckzprotier": 4,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_sxb2_poi.jpg"
   },
   {
@@ -5197,7 +5197,7 @@
     "courseid": 1,
     "workshopid": "3617813187",
     "ckznubtier": 5,
-    "ckzprotier": 0,
+    "ckzprotier": 5,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_sxb2_slideasy.jpg"
@@ -5208,7 +5208,7 @@
     "courseid": 1,
     "workshopid": "3660159654",
     "ckznubtier": 6,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_sxb2_trashspace.jpg"
@@ -5219,9 +5219,9 @@
     "courseid": 1,
     "workshopid": "3729339057",
     "ckznubtier": 6,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_sxb2_xbcmzl.jpg"
   },
   {
@@ -5230,9 +5230,9 @@
     "courseid": 2,
     "workshopid": "3729339057",
     "ckznubtier": 6,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_sxb2_xbcmzl_2.jpg"
   },
   {
@@ -5241,7 +5241,7 @@
     "courseid": 1,
     "workshopid": "3277307618",
     "ckznubtier": 6,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_sxb_sc_collapse.jpg"
@@ -5252,10 +5252,10 @@
     "courseid": 1,
     "workshopid": "3792212506",
     "ckznubtier": 5,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
-    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/.jpg"
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_techtonic_v2_ldr.jpg"
   },
   {
     "mapname": "kz_techtonic_v2_ldr",
@@ -5263,10 +5263,10 @@
     "courseid": 2,
     "workshopid": "3792212506",
     "ckznubtier": 2,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
-    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/.jpg"
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_techtonic_v2_ldr_2.jpg"
   },
   {
     "mapname": "kz_thrombosis",
@@ -5274,7 +5274,7 @@
     "courseid": 1,
     "workshopid": "3419129481",
     "ckznubtier": 6,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_thrombosis.jpg"
@@ -5318,27 +5318,27 @@
     "courseid": 1,
     "workshopid": "3600371852",
     "ckznubtier": 2,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_twiivo.jpg"
   },
   {
     "mapname": "kz_unmake",
     "coursename": "Main",
     "courseid": 1,
-    "workshopid": "3425790105",
+    "workshopid": "3843455539",
     "ckznubtier": 7,
-    "ckzprotier": 0,
+    "ckzprotier": 7,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_unmake.jpg"
   },
   {
     "mapname": "kz_unmake",
-    "coursename": "Bonus 1",
+    "coursename": "Bonus1",
     "courseid": 2,
-    "workshopid": "3425790105",
+    "workshopid": "3843455539",
     "ckznubtier": 1,
     "ckzprotier": 1,
     "vnlnubtier": 1,
@@ -5347,9 +5347,9 @@
   },
   {
     "mapname": "kz_unmake",
-    "coursename": "Bonus 2",
+    "coursename": "Bonus2",
     "courseid": 3,
-    "workshopid": "3425790105",
+    "workshopid": "3843455539",
     "ckznubtier": 7,
     "ckzprotier": 7,
     "vnlnubtier": 10,
@@ -5395,9 +5395,9 @@
     "courseid": 2,
     "workshopid": "3558413325",
     "ckznubtier": 8,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_variety_x_2.jpg"
   },
   {
@@ -5406,9 +5406,9 @@
     "courseid": 3,
     "workshopid": "3558413325",
     "ckznubtier": 8,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_variety_x_3.jpg"
   },
   {
@@ -5417,9 +5417,9 @@
     "courseid": 4,
     "workshopid": "3558413325",
     "ckznubtier": 8,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_variety_x_4.jpg"
   },
   {
@@ -5451,8 +5451,8 @@
     "workshopid": "3609005902",
     "ckznubtier": 3,
     "ckzprotier": 3,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_village.jpg"
   },
   {
@@ -5483,9 +5483,9 @@
     "courseid": 1,
     "workshopid": "3715143084",
     "ckznubtier": 3,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_warcrime_business.jpg"
   },
   {
@@ -5494,10 +5494,10 @@
     "courseid": 1,
     "workshopid": "3790562440",
     "ckznubtier": 3,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
-    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/.jpg"
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_warrior.jpg"
   },
   {
     "mapname": "kz_wasabi",
@@ -5505,9 +5505,9 @@
     "courseid": 1,
     "workshopid": "3469288337",
     "ckznubtier": 2,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 5,
-    "vnlprotier": 0,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_wasabi.jpg"
   },
   {
@@ -5517,8 +5517,8 @@
     "workshopid": "3469288337",
     "ckznubtier": 3,
     "ckzprotier": 4,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_wasabi_2.jpg"
   },
   {
@@ -5551,7 +5551,7 @@
     "ckznubtier": 2,
     "ckzprotier": 2,
     "vnlnubtier": 3,
-    "vnlprotier": 0,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_weightless.jpg"
   },
   {
@@ -5572,8 +5572,8 @@
     "workshopid": "3453892880",
     "ckznubtier": 3,
     "ckzprotier": 3,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_weightless_3.jpg"
   },
   {
@@ -5715,8 +5715,8 @@
     "workshopid": "3608094345",
     "ckznubtier": 3,
     "ckzprotier": 3,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_wumpus_2.jpg"
   },
   {
@@ -5759,8 +5759,8 @@
     "workshopid": "3590350906",
     "ckznubtier": 1,
     "ckzprotier": 2,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_xc_rocks.jpg"
   },
   {
@@ -5770,8 +5770,8 @@
     "workshopid": "3590350906",
     "ckznubtier": 1,
     "ckzprotier": 1,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_xc_rocks_2.jpg"
   },
   {
@@ -5780,9 +5780,9 @@
     "courseid": 1,
     "workshopid": "3769664404",
     "ckznubtier": 4,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_xiaobitu.jpg"
   },
   {
@@ -5791,9 +5791,9 @@
     "courseid": 2,
     "workshopid": "3769664404",
     "ckznubtier": 3,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_xiaobitu_2.jpg"
   },
   {
@@ -5802,9 +5802,9 @@
     "courseid": 1,
     "workshopid": "3124558836",
     "ckznubtier": 2,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_xmas2023.jpg"
   },
   {
@@ -5835,9 +5835,9 @@
     "courseid": 1,
     "workshopid": "3465890453",
     "ckznubtier": 2,
-    "ckzprotier": 0,
-    "vnlnubtier": 0,
-    "vnlprotier": 0,
+    "ckzprotier": 1,
+    "vnlnubtier": 1,
+    "vnlprotier": 1,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_xyzeron.jpg"
   },
   {
@@ -5846,7 +5846,7 @@
     "courseid": 1,
     "workshopid": "3612290420",
     "ckznubtier": 6,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_zhongbitu.jpg"
@@ -5857,7 +5857,7 @@
     "courseid": 1,
     "workshopid": "3479838886",
     "ckznubtier": 4,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_zoomer_fix.jpg"
@@ -5868,7 +5868,7 @@
     "courseid": 1,
     "workshopid": "3464453718",
     "ckznubtier": 5,
-    "ckzprotier": 0,
+    "ckzprotier": 1,
     "vnlnubtier": 10,
     "vnlprotier": 10,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/skz_bananaysoda_2.jpg"
@@ -5894,5 +5894,445 @@
     "vnlnubtier": 4,
     "vnlprotier": 4,
     "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/vnl_lea.jpg"
+  },
+  {
+    "mapname": "kz_kiwiconvulsion",
+    "coursename": "Main",
+    "courseid": 1,
+    "workshopid": "3810303255",
+    "ckznubtier": 8,
+    "ckzprotier": 8,
+    "vnlnubtier": 10,
+    "vnlprotier": 10,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_kiwiconvulsion.jpg"
+  },
+  {
+    "mapname": "kz_suspirium",
+    "coursename": "main",
+    "courseid": 1,
+    "workshopid": "3811982327",
+    "ckznubtier": 3,
+    "ckzprotier": 0,
+    "vnlnubtier": 0,
+    "vnlprotier": 0,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_suspirium.jpg"
+  },
+  {
+    "mapname": "kz_imaginary",
+    "coursename": "Main",
+    "courseid": 1,
+    "workshopid": "3812048009",
+    "ckznubtier": 4,
+    "ckzprotier": 0,
+    "vnlnubtier": 0,
+    "vnlprotier": 0,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_imaginary.jpg"
+  },
+  {
+    "mapname": "kz_blackforest",
+    "coursename": "main",
+    "courseid": 1,
+    "workshopid": "3812792491",
+    "ckznubtier": 2,
+    "ckzprotier": 0,
+    "vnlnubtier": 0,
+    "vnlprotier": 0,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_blackforest.jpg"
+  },
+  {
+    "mapname": "kz_slide_red",
+    "coursename": "Main",
+    "courseid": 1,
+    "workshopid": "3813588774",
+    "ckznubtier": 6,
+    "ckzprotier": 0,
+    "vnlnubtier": 10,
+    "vnlprotier": 10,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_slide_red.jpg"
+  },
+  {
+    "mapname": "kz_kiwicorridor",
+    "coursename": "Main",
+    "courseid": 1,
+    "workshopid": "3813932692",
+    "ckznubtier": 7,
+    "ckzprotier": 0,
+    "vnlnubtier": 10,
+    "vnlprotier": 10,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_kiwicorridor.jpg"
+  },
+  {
+    "mapname": "kz_sakhalin",
+    "coursename": "Main",
+    "courseid": 1,
+    "workshopid": "3818832735",
+    "ckznubtier": 6,
+    "ckzprotier": 6,
+    "vnlnubtier": 10,
+    "vnlprotier": 10,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_sakhalin.jpg"
+  },
+  {
+    "mapname": "kz_baxter",
+    "coursename": "Main",
+    "courseid": 1,
+    "workshopid": "3819196793",
+    "ckznubtier": 1,
+    "ckzprotier": 0,
+    "vnlnubtier": 0,
+    "vnlprotier": 0,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_baxter.jpg"
+  },
+  {
+    "mapname": "kz_void",
+    "coursename": "Main",
+    "courseid": 1,
+    "workshopid": "3821135906",
+    "ckznubtier": 3,
+    "ckzprotier": 0,
+    "vnlnubtier": 0,
+    "vnlprotier": 0,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_void.jpg"
+  },
+  {
+    "mapname": "kz_tense",
+    "coursename": "Main",
+    "courseid": 1,
+    "workshopid": "3821737136",
+    "ckznubtier": 7,
+    "ckzprotier": 0,
+    "vnlnubtier": 10,
+    "vnlprotier": 10,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_tense.jpg"
+  },
+  {
+    "mapname": "kz_surf_abaddon",
+    "coursename": "Main",
+    "courseid": 1,
+    "workshopid": "3826098108",
+    "ckznubtier": 6,
+    "ckzprotier": 0,
+    "vnlnubtier": 10,
+    "vnlprotier": 10,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_surf_abaddon.jpg"
+  },
+  {
+    "mapname": "kz_gy_agitation",
+    "coursename": "Main",
+    "courseid": 1,
+    "workshopid": "3827297515",
+    "ckznubtier": 4,
+    "ckzprotier": 0,
+    "vnlnubtier": 10,
+    "vnlprotier": 10,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_gy_agitation.jpg"
+  },
+  {
+    "mapname": "kz_redemption",
+    "coursename": "main",
+    "courseid": 1,
+    "workshopid": "3818757917",
+    "ckznubtier": 1,
+    "ckzprotier": 0,
+    "vnlnubtier": 0,
+    "vnlprotier": 0,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_redemption.jpg"
+  },
+  {
+    "mapname": "kz_sirocco",
+    "coursename": "Main",
+    "courseid": 1,
+    "workshopid": "3820688023",
+    "ckznubtier": 6,
+    "ckzprotier": 0,
+    "vnlnubtier": 10,
+    "vnlprotier": 10,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_sirocco.jpg"
+  },
+  {
+    "mapname": "kz_aurajoki",
+    "coursename": "Main",
+    "courseid": 1,
+    "workshopid": "3829464841",
+    "ckznubtier": 2,
+    "ckzprotier": 0,
+    "vnlnubtier": 0,
+    "vnlprotier": 0,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_aurajoki.jpg"
+  },
+  {
+    "mapname": "kz_gasworkspark",
+    "coursename": "Main Course",
+    "courseid": 1,
+    "workshopid": "3830039059",
+    "ckznubtier": 2,
+    "ckzprotier": 0,
+    "vnlnubtier": 0,
+    "vnlprotier": 0,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_gasworkspark.jpg"
+  },
+  {
+    "mapname": "kz_sunshine",
+    "coursename": "kz_sunshine",
+    "courseid": 1,
+    "workshopid": "3830064858",
+    "ckznubtier": 2,
+    "ckzprotier": 0,
+    "vnlnubtier": 0,
+    "vnlprotier": 0,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_sunshine.jpg"
+  },
+  {
+    "mapname": "kz_slide_rov_od",
+    "coursename": "Main",
+    "courseid": 1,
+    "workshopid": "3830131528",
+    "ckznubtier": 5,
+    "ckzprotier": 0,
+    "vnlnubtier": 10,
+    "vnlprotier": 10,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_slide_rov_od.jpg"
+  },
+  {
+    "mapname": "kz_how2slide",
+    "coursename": "Main",
+    "courseid": 1,
+    "workshopid": "3832249551",
+    "ckznubtier": 3,
+    "ckzprotier": 0,
+    "vnlnubtier": 0,
+    "vnlprotier": 0,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_how2slide.jpg"
+  },
+  {
+    "mapname": "kz_how2slide",
+    "coursename": "bonus1",
+    "courseid": 2,
+    "workshopid": "3832249551",
+    "ckznubtier": 0,
+    "ckzprotier": 0,
+    "vnlnubtier": 0,
+    "vnlprotier": 0,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_how2slide_2.jpg"
+  },
+  {
+    "mapname": "kz_overgrowth",
+    "coursename": "Main",
+    "courseid": 1,
+    "workshopid": "3834043273",
+    "ckznubtier": 7,
+    "ckzprotier": 0,
+    "vnlnubtier": 10,
+    "vnlprotier": 10,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_overgrowth.jpg"
+  },
+  {
+    "mapname": "kz_gfy_limit_sct2",
+    "coursename": "Main",
+    "courseid": 1,
+    "workshopid": "3834136573",
+    "ckznubtier": 2,
+    "ckzprotier": 0,
+    "vnlnubtier": 0,
+    "vnlprotier": 0,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_gfy_limit_sct2.jpg"
+  },
+  {
+    "mapname": "kz_sky_to_acc1",
+    "coursename": "Main",
+    "courseid": 1,
+    "workshopid": "3834878951",
+    "ckznubtier": 6,
+    "ckzprotier": 0,
+    "vnlnubtier": 10,
+    "vnlprotier": 10,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_sky_to_acc1.jpg"
+  },
+  {
+    "mapname": "kz_sky_to_acc1",
+    "coursename": "Bonus1",
+    "courseid": 2,
+    "workshopid": "3834878951",
+    "ckznubtier": 0,
+    "ckzprotier": 0,
+    "vnlnubtier": 0,
+    "vnlprotier": 0,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_sky_to_acc1_2.jpg"
+  },
+  {
+    "mapname": "kz_ascend_hv",
+    "coursename": "Main",
+    "courseid": 1,
+    "workshopid": "3835152316",
+    "ckznubtier": 4,
+    "ckzprotier": 0,
+    "vnlnubtier": 0,
+    "vnlprotier": 0,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_ascend_hv.jpg"
+  },
+  {
+    "mapname": "kz_azure",
+    "coursename": "Main",
+    "courseid": 1,
+    "workshopid": "3835360980",
+    "ckznubtier": 4,
+    "ckzprotier": 0,
+    "vnlnubtier": 0,
+    "vnlprotier": 0,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_azure.jpg"
+  },
+  {
+    "mapname": "kz_apiisnotresponding",
+    "coursename": "Main",
+    "courseid": 1,
+    "workshopid": "3835890711",
+    "ckznubtier": 1,
+    "ckzprotier": 0,
+    "vnlnubtier": 0,
+    "vnlprotier": 0,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_apiisnotresponding.jpg"
+  },
+  {
+    "mapname": "kz_frpt_bhop_peaceful",
+    "coursename": "Main",
+    "courseid": 1,
+    "workshopid": "3842410265",
+    "ckznubtier": 3,
+    "ckzprotier": 0,
+    "vnlnubtier": 0,
+    "vnlprotier": 0,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_frpt_bhop_peaceful.jpg"
+  },
+  {
+    "mapname": "kz_diriyah",
+    "coursename": "Main",
+    "courseid": 1,
+    "workshopid": "3843928331",
+    "ckznubtier": 2,
+    "ckzprotier": 0,
+    "vnlnubtier": 0,
+    "vnlprotier": 0,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_diriyah.jpg"
+  },
+  {
+    "mapname": "kz_bhop_badges2",
+    "coursename": "Main",
+    "courseid": 1,
+    "workshopid": "3848785939",
+    "ckznubtier": 4,
+    "ckzprotier": 0,
+    "vnlnubtier": 0,
+    "vnlprotier": 0,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_bhop_badges2.jpg"
+  },
+  {
+    "mapname": "kz_lionharder",
+    "coursename": "Main",
+    "courseid": 1,
+    "workshopid": "3850119927",
+    "ckznubtier": 7,
+    "ckzprotier": 0,
+    "vnlnubtier": 10,
+    "vnlprotier": 10,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_lionharder.jpg"
+  },
+  {
+    "mapname": "kz_lionharder",
+    "coursename": "Bonus 1",
+    "courseid": 2,
+    "workshopid": "3850119927",
+    "ckznubtier": 0,
+    "ckzprotier": 0,
+    "vnlnubtier": 0,
+    "vnlprotier": 0,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_lionharder_2.jpg"
+  },
+  {
+    "mapname": "kz_lionharder",
+    "coursename": "Bonus 2",
+    "courseid": 3,
+    "workshopid": "3850119927",
+    "ckznubtier": 0,
+    "ckzprotier": 0,
+    "vnlnubtier": 0,
+    "vnlprotier": 0,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_lionharder_3.jpg"
+  },
+  {
+    "mapname": "kz_hb_fafnir",
+    "coursename": "Main",
+    "courseid": 1,
+    "workshopid": "3850762901",
+    "ckznubtier": 5,
+    "ckzprotier": 0,
+    "vnlnubtier": 0,
+    "vnlprotier": 0,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_hb_fafnir.jpg"
+  },
+  {
+    "mapname": "kz_nassau",
+    "coursename": "Main",
+    "courseid": 1,
+    "workshopid": "3852863693",
+    "ckznubtier": 2,
+    "ckzprotier": 0,
+    "vnlnubtier": 0,
+    "vnlprotier": 0,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_nassau.jpg"
+  },
+  {
+    "mapname": "kz_nassau",
+    "coursename": "Bonus 1",
+    "courseid": 2,
+    "workshopid": "3852863693",
+    "ckznubtier": 0,
+    "ckzprotier": 0,
+    "vnlnubtier": 0,
+    "vnlprotier": 0,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_nassau_2.jpg"
+  },
+  {
+    "mapname": "kz_nassau",
+    "coursename": "Bonus 2",
+    "courseid": 3,
+    "workshopid": "3852863693",
+    "ckznubtier": 0,
+    "ckzprotier": 10,
+    "vnlnubtier": 0,
+    "vnlprotier": 0,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_nassau_3.jpg"
+  },
+  {
+    "mapname": "kz_sakhalin",
+    "coursename": "Bonus 1",
+    "courseid": 2,
+    "workshopid": "3818832735",
+    "ckznubtier": 0,
+    "ckzprotier": 0,
+    "vnlnubtier": 0,
+    "vnlprotier": 0,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_sakhalin_2.jpg"
+  },
+  {
+    "mapname": "kz_sakhalin",
+    "coursename": "Bonus 2",
+    "courseid": 3,
+    "workshopid": "3818832735",
+    "ckznubtier": 0,
+    "ckzprotier": 0,
+    "vnlnubtier": 0,
+    "vnlprotier": 0,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_sakhalin_3.jpg"
+  },
+  {
+    "mapname": "kz_sakhalin",
+    "coursename": "Bonus 3",
+    "courseid": 4,
+    "workshopid": "3818832735",
+    "ckznubtier": 0,
+    "ckzprotier": 0,
+    "vnlnubtier": 0,
+    "vnlprotier": 0,
+    "image": "https://raw.githubusercontent.com/YesSeir/cs2kz-maps/main/maps/kz_sakhalin_4.jpg"
   }
 ]
