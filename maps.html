@@ -131,11 +131,9 @@
     background:var(--panel2); border:1px solid var(--border); color:var(--muted);
   }
 
-  /* статус картинки */
   tr[data-status="fallback"] .thumb{border-color:#4a3f1d}
   tr[data-status="none"] .thumb{opacity:.4; filter:grayscale(1)}
 
-  /* индикатор «новой» карты */
   tr.is-new { box-shadow: inset 3px 0 0 var(--ok); }
   tr.is-new td:first-child { padding-left: 15px; }
 
@@ -152,7 +150,6 @@
   .hint{font-size:11.5px; color:var(--muted); margin-top:6px; line-height:1.45}
   .hint code{background:var(--panel2); padding:1px 5px; border-radius:4px; font-size:11px}
 
-  /* модалка */
   .modal-backdrop{
     position:fixed; inset:0; background:#000a; z-index:120;
     display:none; align-items:center; justify-content:center; padding:20px;
@@ -225,19 +222,19 @@
       <div class="row4">
         <div class="field">
           <label for="ckznubtier">ckznubtier</label>
-          <input id="ckznubtier" name="ckznubtier" type="number" min="1" max="10" step="1" value="1">
+          <input id="ckznubtier" name="ckznubtier" type="number" min="0" max="10" step="1" value="0">
         </div>
         <div class="field">
           <label for="ckzprotier">ckzprotier</label>
-          <input id="ckzprotier" name="ckzprotier" type="number" min="1" max="10" step="1" value="1">
+          <input id="ckzprotier" name="ckzprotier" type="number" min="0" max="10" step="1" value="0">
         </div>
         <div class="field">
           <label for="vnlnubtier">vnlnubtier</label>
-          <input id="vnlnubtier" name="vnlnubtier" type="number" min="1" max="10" step="1" value="1">
+          <input id="vnlnubtier" name="vnlnubtier" type="number" min="0" max="10" step="1" value="0">
         </div>
         <div class="field">
           <label for="vnlprotier">vnlprotier</label>
-          <input id="vnlprotier" name="vnlprotier" type="number" min="1" max="10" step="1" value="1">
+          <input id="vnlprotier" name="vnlprotier" type="number" min="0" max="10" step="1" value="0">
         </div>
       </div>
 
@@ -284,6 +281,7 @@
     <div class="hint">
       Превью берётся из локальной папки <code>maps/</code> рядом с этим HTML.
       Если файла нет — подставляется картинка из поля <code>image</code> (GitHub).
+      Сортировка: по <code>mapname</code>, затем по <code>courseid</code>.
     </div>
   </section>
 
@@ -313,31 +311,46 @@
   const NEW_KEY     = 'cs2kz-maps-newkeys';
 
   let maps = [];
-  let editIndex = -1;
+  let editKey = null;            // ключ редактируемой карты (null = режим добавления)
   let searchQuery = '';
   let filterNoImg = false;
   let newKeys = new Set();
-  const statusCache = new Map(); // mapKey -> {local:bool, remote:bool}
+  const statusCache = new Map();
 
   const $ = id => document.getElementById(id);
   const esc = s => String(s ?? '').replace(/[&<>"']/g,
     c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const mapKey = m => `${m.mapname}__${m.courseid}`;
+  const num = (v, def = 0) => {
+    const n = Number(v);
+    return Number.isFinite(n) ? n : def;
+  };
+
+  /* ---------- Сортировка ---------- */
+  function sortMaps() {
+    maps.sort((a, b) => {
+      const c = String(a.mapname).localeCompare(
+        String(b.mapname), undefined,
+        { numeric: true, sensitivity: 'base' }
+      );
+      if (c !== 0) return c;
+      return num(a.courseid, 0) - num(b.courseid, 0);
+    });
+  }
 
   /* ---------- Картинки ---------- */
   function buildImage(mapname, courseid) {
-    const cid = Number(courseid);
-    const suffix = (Number.isFinite(cid) && cid > 1) ? '_' + cid : '';
+    const cid = num(courseid, 1);
+    const suffix = cid > 1 ? '_' + cid : '';
     return `${IMG_BASE}${mapname}${suffix}.jpg`;
   }
-
   function localImage(mapname, courseid) {
-    const cid = Number(courseid);
-    const suffix = (Number.isFinite(cid) && cid > 1) ? '_' + cid : '';
+    const cid = num(courseid, 1);
+    const suffix = cid > 1 ? '_' + cid : '';
     return `${LOCAL_DIR}${mapname}${suffix}.jpg`;
   }
 
-  const imgProbeCache = new Map(); // url -> Promise<boolean>
+  const imgProbeCache = new Map();
   function probeImage(url) {
     if (!imgProbeCache.has(url)) {
       imgProbeCache.set(url, new Promise(resolve => {
@@ -363,7 +376,7 @@
       });
   }
 
-  /* ---------- Toast ---------- */
+  /* ---------- Toast / Storage ---------- */
   function toast(msg, type = '') {
     const t = $('toast');
     t.textContent = msg;
@@ -372,7 +385,6 @@
     t._timer = setTimeout(() => { t.className = 'toast ' + type; }, 2400);
   }
 
-  /* ---------- Storage ---------- */
   function save() {
     try { localStorage.setItem(STORAGE_KEY, JSON.stringify(maps, null, 2)); } catch (e) {}
   }
@@ -388,16 +400,16 @@
 
   function normalize(m) {
     const name = String(m.mapname || '').trim();
-    const cid  = Number(m.courseid) || 1;
+    const cid  = Math.max(1, num(m.courseid, 1));
     return {
       mapname:     name,
       coursename:  String(m.coursename || 'Main').trim() || 'Main',
       courseid:    cid,
       workshopid:  String(m.workshopid ?? '').trim(),
-      ckznubtier:  Number(m.ckznubtier) || 1,
-      ckzprotier:  Number(m.ckzprotier) || 1,
-      vnlnubtier:  Number(m.vnlnubtier) || 1,
-      vnlprotier:  Number(m.vnlprotier) || 1,
+      ckznubtier:  num(m.ckznubtier, 0),
+      ckzprotier:  num(m.ckzprotier, 0),
+      vnlnubtier:  num(m.vnlnubtier, 0),
+      vnlprotier:  num(m.vnlprotier, 0),
       image:       buildImage(name, cid)
     };
   }
@@ -414,7 +426,6 @@
         const res = await fetch('maps.json', { cache: 'no-store' });
         if (res.ok) {
           maps = (await res.json()).map(normalize);
-          save();
         }
       } catch (e) {
         setTimeout(() => toast(
@@ -423,6 +434,8 @@
         ), 300);
       }
     }
+    sortMaps();
+    save();
     await Promise.all(maps.map(ensureStatus));
     render();
     updateCounters();
@@ -431,7 +444,7 @@
   /* ---------- Превью в форме ---------- */
   function updatePreview() {
     const name = $('mapname').value.trim();
-    const cid  = Number($('courseid').value) || 1;
+    const cid  = num($('courseid').value, 1);
     const box  = $('imgPreview');
     if (!name) { box.textContent = '—'; return; }
 
@@ -514,10 +527,8 @@
 
   /* ---------- Счётчики ---------- */
   function updateCounters() {
-    // всего записей
     $('counter').textContent = `${maps.length} ${plural(maps.length)}`;
 
-    // без локальной картинки
     let noLocal = 0;
     maps.forEach(m => {
       const st = statusCache.get(mapKey(m));
@@ -527,7 +538,6 @@
     if (noLocal > 0) { noImgEl.textContent = noLocal; noImgEl.style.display = ''; }
     else { noImgEl.style.display = 'none'; }
 
-    // новые карты
     let newCount = 0;
     maps.forEach(m => { if (newKeys.has(mapKey(m))) newCount++; });
     const newEl = $('newCount');
@@ -569,26 +579,26 @@
   }
 
   function resetForm() {
-    editIndex = -1;
+    editKey = null;
     $('mapForm').reset();
     $('coursename').value = 'Main';
     $('courseid').value = 1;
-    $('ckznubtier').value = 1;
-    $('ckzprotier').value = 1;
-    $('vnlnubtier').value = 1;
-    $('vnlprotier').value = 1;
+    $('ckznubtier').value = 0;
+    $('ckzprotier').value = 0;
+    $('vnlnubtier').value = 0;
+    $('vnlprotier').value = 0;
     $('formTitle').textContent = 'Добавить карту';
     $('btnSubmit').textContent = 'Добавить';
     $('btnCancel').disabled = true;
     updatePreview();
   }
 
-  /* ---------- Переходы ---------- */
+  /* ---------- Общее обновление ---------- */
   async function touch() {
+    sortMaps();
     save();
     render();
     updateCounters();
-    // пробуем неизвестные картинки в фоне, потом обновляем UI
     const unknown = maps.filter(m => !statusCache.has(mapKey(m)));
     if (unknown.length) {
       await Promise.all(unknown.map(ensureStatus));
@@ -597,7 +607,7 @@
     }
   }
 
-  /* ---------- События формы ---------- */
+  /* ---------- Submit формы ---------- */
   $('mapForm').addEventListener('submit', e => {
     e.preventDefault();
     const data = formData();
@@ -605,28 +615,32 @@
     if (!data.mapname)    return toast('Укажи mapname', 'err');
     if (!data.workshopid) return toast('Укажи workshopid', 'err');
 
-    const dup = maps.findIndex((m, i) =>
-      m.mapname.toLowerCase() === data.mapname.toLowerCase() &&
-      Number(m.courseid) === Number(data.courseid) && i !== editIndex
-    );
+    const key = mapKey(data);
 
-    if (editIndex === -1) {
-      if (dup !== -1) return toast('Такая карта с этим courseid уже есть', 'err');
+    if (editKey === null) {
+      // добавление
+      if (maps.some(m => mapKey(m) === key))
+        return toast('Такая карта с этим courseid уже есть', 'err');
       maps.push(data);
-      newKeys.add(mapKey(data));
+      newKeys.add(key);
       persistNew();
       toast('Добавлено: ' + data.mapname, 'ok');
     } else {
-      if (dup !== -1) return toast('Конфликт: такая карта уже есть', 'err');
-      const oldKey = mapKey(maps[editIndex]);
-      maps[editIndex] = data;
-      const newKey = mapKey(data);
-      if (newKeys.has(oldKey)) {
-        newKeys.delete(oldKey);
-        newKeys.add(newKey);
-        persistNew();
+      // редактирование
+      const idx = maps.findIndex(m => mapKey(m) === editKey);
+      if (idx === -1) {
+        toast('Карта не найдена (возможно удалена)', 'err');
+      } else {
+        if (maps.some((m, i) => mapKey(m) === key && i !== idx))
+          return toast('Конфликт: такая карта уже есть', 'err');
+        maps[idx] = data;
+        if (newKeys.has(editKey)) {
+          newKeys.delete(editKey);
+          newKeys.add(key);
+          persistNew();
+        }
+        toast('Обновлено: ' + data.mapname, 'ok');
       }
-      toast('Обновлено: ' + data.mapname, 'ok');
     }
 
     resetForm();
@@ -641,7 +655,7 @@
   document.addEventListener('keydown', e => {
     if (e.key === 'Escape') {
       if ($('discordModal').classList.contains('show')) closeModal();
-      else if (editIndex !== -1) resetForm();
+      else if (editKey !== null) resetForm();
     }
   });
 
@@ -650,10 +664,13 @@
     const btn = e.target.closest('button[data-act]');
     if (!btn) return;
     const i = Number(btn.dataset.i);
+    const m = maps[i];
+    if (!m) return;
+    const key = mapKey(m);
 
     if (btn.dataset.act === 'edit') {
-      editIndex = i;
-      fillForm(maps[i]);
+      editKey = key;
+      fillForm(m);
       $('formTitle').textContent = 'Редактировать карту';
       $('btnSubmit').textContent = 'Сохранить';
       $('btnCancel').disabled = false;
@@ -662,13 +679,11 @@
     }
 
     if (btn.dataset.act === 'del') {
-      if (!confirm(`Удалить «${maps[i].mapname}» (course ${maps[i].courseid})?`)) return;
-      const key = mapKey(maps[i]);
+      if (!confirm(`Удалить «${m.mapname}» (course ${m.courseid})?`)) return;
       newKeys.delete(key);
       persistNew();
       maps.splice(i, 1);
-      if (editIndex === i) resetForm();
-      else if (editIndex > i) editIndex--;
+      if (editKey === key) resetForm();
       touch();
       toast('Удалено', 'ok');
     }
@@ -705,6 +720,7 @@
       toast('Нет новых карт с courseid = 1', 'err');
       return;
     }
+    // maps уже отсортирован
     const lines = list.map(m => `${m.mapname} (Tier ${m.ckznubtier})`);
     const text = `Добавил карты\n\`\`\`\n${lines.join('\n')}\n\`\`\``;
     $('discordOutput').value = text;
@@ -743,6 +759,7 @@
   /* ---------- Экспорт / импорт ---------- */
   function downloadJSON() {
     if (!maps.length) return toast('Список пуст', 'err');
+    sortMaps();
     const blob = new Blob([JSON.stringify(maps, null, 2)], { type: 'application/json' });
     const url = URL.createObjectURL(blob);
     const a = document.createElement('a');
@@ -754,6 +771,7 @@
 
   async function copyJSON() {
     if (!maps.length) return toast('Список пуст', 'err');
+    sortMaps();
     const text = JSON.stringify(maps, null, 2);
     try {
       await navigator.clipboard.writeText(text);
@@ -790,7 +808,6 @@
         } else {
           maps = maps.concat(incoming);
         }
-        save();
         resetForm();
         touch();
         toast(`Импортировано: ${incoming.length}`, 'ok');
@@ -802,7 +819,6 @@
     e.target.value = '';
   });
 
-  /* ---------- Старт ---------- */
   init();
 })();
 </script>
